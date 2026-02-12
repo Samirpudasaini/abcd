@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bhadreshowr Pharmacy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Sigmar&display=swap"
+    rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"> 
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="logo">
+            <span class="Gym">
+                <img src="Images/logo.png" alt="Pharmacylogo">
+            </span>
+        </div>
+
+        <!-- Hamburger Icon for Mobile Menu -->
+        <div class="hamburger" onclick="toggleMenu()">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#aboutus">About Us</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+            </ul>
+        </nav>
+        <script src="toogle.js"></script>
+    </header>
+    
+    <section class="webpageintro">
+        <div class="Image-left">
+          <img src="Images/EHIK.gif" alt="Pharmacy">
+        </div>
+          <div class="container-right">
+            <div class="typing"><span id="text"></span>
+              <div class="cursor"></div>
+            </div>
+          </div>
+          <script src="main.js"></script>
+    </section >
+    <div id="gallery"></div>
+<section  class="Images-gallery">
+      
+      <div class="gallery">
+        <div class="text">
+          <h2>Gallery</h2>
+        </div>
+        <div class="gallery-container">
+          <img src="Images/image1.jpg" alt="image 1" class="gallery-image active">
+          <img src="Images/image2.jpg" alt="image 2" class="gallery-image">
+          <img src="Images/image3.jpg" alt="image 3" class="gallery-image">
+          <img src="Images/image4.jpg" alt="image 4" class="gallery-image">
+          <img src="Images/image5.jpg" alt="image 5" class="gallery-image">
+          <img src="Images/image1.jpg" alt="image 1" class="gallery-image active">
+          <img src="Images/image2.jpg" alt="image 2" class="gallery-image">
+          <img src="Images/image3.jpg" alt="image 3" class="gallery-image">
+          <img src="Images/image4.jpg" alt="image 4" class="gallery-image">
+          <img src="Images/image5.jpg" alt="image 5" class="gallery-image">
+      
+        </div>
+      
+        <button class="prev-btn">&lt;</button>
+        <button class="next-btn">&gt;</button>
+      
+        <div class="nav-dots">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span id="aboutus" class="dot"></span>
+      
+        </div>
+      </div>
+</section>
+    <script src="gallery.js"></script>
+<section  class="aboutus">
+  <div class="h2">
+    <h2>About Us</h2>
+  </div>
+  
+  <div class="aboutus-container">
+    <div class="aboutus-text">
+      <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+        Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim.</p>
+      <p class="text2"><strong>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore.</strong>
+      </p>
+      <div class="button-container">
+        <button class="book-call">Book a Call</button>
+      </div> 
+    </div>
+    <div class="aboutus-image">
+      <img src="Images/image3.jpg" alt="About Us" class="bounce-image">
+    </div>
+  </div>
+
+  <div class="services">
+    <div class="service-item">
+      <h3>01 Development</h3>
+      <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+        Duis aute irure dolor in reprehenderit in voluptate velit.</p>
+    </div>
+    <div class="service-item">
+      <h3>02 Design projects</h3>
+      <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+        Duis aute irure dolor in reprehenderit in voluptate velit.</p>
+    </div>
+    <div class="service-item">
+      <h3>03 New materials</h3>
+      <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+        Duis aute irure dolor in reprehenderit in voluptate velit.</p>
+    </div>
+  </div>
+</section>
+<section class="Ourteam">
+  <div class="ourteam-text">
+    <h1>Our team</h1>
+    <h2>Leadrship Team</h2>
+    <p>We are building the future of Pharmacy</p>
+  </div>
+  <div class="team-members">
+    <div class="member">
+      <img src="Images/abt2.jpg" alt="Laxmi's photo">
+      <p>Founder&CEO</p>
+      <h2>Laxmi Devi Tiwari</h2>
+      <div class="social-links">
+        <a href="https://www.facebook.com/Sameerpudasaini12/"><i class="fab fa-facebook"></i></a>
+        <a href="https://mail.google.com/mail/u/0/#inbox"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="member">
+      <img src="Images/abt2.jpg" alt="Laxmi's photo">
+      <p>Founder&CEO</p>
+      <h2>Laxmi Devi Tiwari</h2>
+      <div class="social-links">
+        <a href="https://www.facebook.com/Sameerpudasaini12/"><i class="fab fa-facebook"></i></a>
+        <a href="https://mail.google.com/mail/u/0/#inbox"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="member">
+      <img src="Images/abt2.jpg" alt="Laxmi's photo" class="img1">
+      <p>Founder&CEO</p>
+      <h2>Laxmi Devi Tiwari</h2>
+      <div class="social-links">
+        <a href="https://www.facebook.com/Sameerpudasaini12/"><i class="fab fa-facebook"></i></a>
+        <a href="https://mail.google.com/mail/u/0/#inbox"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+   
+  
+
+</body>
+</html>
